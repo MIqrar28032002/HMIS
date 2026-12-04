@@ -1,4 +1,4 @@
-![HMIS](HMIS.png)
+![HMIS](HMIS.jpg)
 Hospital Management Information System (HMIS)
 
 Project Status:  In Progress
